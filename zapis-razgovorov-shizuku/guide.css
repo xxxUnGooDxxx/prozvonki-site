@@ -1,0 +1,79 @@
+.shizuku-guide [id] {
+  scroll-margin-top: 5.5rem;
+}
+
+.guide-shortcuts,
+.guide-callout,
+.guide-detail-body {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.guide-shortcuts {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.content-main .guide-shortcuts h2 {
+  font-size: 1.25rem;
+}
+
+.guide-callout {
+  padding: clamp(16px, 3vw, 26px);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--green);
+  border-radius: 12px;
+  background: var(--mint);
+}
+
+.guide-details {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+}
+
+.guide-details summary {
+  padding: 14px 16px;
+  color: var(--green-dark);
+  font-weight: 800;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.guide-detail-body {
+  padding: 0 16px 16px;
+}
+
+.guide-detail-body[id] {
+  scroll-margin-top: 10rem;
+}
+
+.shizuku-guide .content-main ol {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.shizuku-guide :is(p, li) a:not(.header-link) {
+  color: var(--green-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.shizuku-guide .header-link {
+  display: inline-flex;
+  max-width: 100%;
+}
+
+@media (max-width: 760px) {
+  .shizuku-guide [id] {
+    scroll-margin-top: 1rem;
+  }
+
+  .shizuku-guide .guide-detail-body[id] {
+    scroll-margin-top: 7rem;
+  }
+}

@@ -22,6 +22,7 @@
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="../../ProZvonki%20200%20na%20200.png">
   <link rel="stylesheet" href="../../styles.css?v=shizuku-video-layout">
+  <link rel="stylesheet" href="../../zapis-razgovorov-shizuku/guide.css">
   <script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109706895','ym');ym(109706895,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:"dataLayer",referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProZvonki","item":"https://pro-zvonki.ru/en/"},{"@type":"ListItem","position":2,"name":"Call recording via Shizuku","item":"https://pro-zvonki.ru/en/call-recording-shizuku/"}]},{"@type":"HowTo","name":"How to set up call recording in ProZvonki via Shizuku","description":"Step-by-step guide to enable phone call recording in the ProZvonki Android dialer via Shizuku. Available in the current Google Play and RuStore builds on Android 11 and newer.","step":[{"@type":"HowToStep","position":1,"name":"Install ProZvonki","text":"Install the current ProZvonki build from Google Play or RuStore. Shizuku call recording is available in both."},{"@type":"HowToStep","position":2,"name":"Install Shizuku","text":"Download and install the separate Shizuku app by RikkaApps from the official GitHub releases page."},{"@type":"HowToStep","position":3,"name":"Start the Shizuku service","text":"Start Shizuku: on Android 11 and newer via wireless debugging right on the phone, or via ADB from a computer, or with one tap on a rooted device."},{"@type":"HowToStep","position":4,"name":"Open the recording settings in ProZvonki","text":"In ProZvonki open Settings, the Data section, the Call recording item."},{"@type":"HowToStep","position":5,"name":"Grant the Shizuku permission","text":"Tap Grant Shizuku permission and confirm the request. The status should change to Shizuku ready."},{"@type":"HowToStep","position":6,"name":"Enable auto-recording","text":"Turn on the Auto-record all calls toggle. Recordings are linked to calls in the journal and stored on the device in encrypted form."}]}]}</script>
   <script>(function(){try{var k='pz-theme',t=localStorage.getItem(k);if(t!=='light'&&t!=='dark'){var h=new Date().getHours();t=(h>=19||h<7)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
@@ -34,7 +35,7 @@
     <nav class="top-nav" aria-label="Navigation"><a href="../android-dialer/">Dialer</a><a href="../call-crm/">CRM</a><a href="../client-call-tracking/">Call tracking</a><a href="../call-reports/">Reports</a><a href="/en/faq/">FAQ</a><a href="../../zapis-razgovorov-shizuku/" hreflang="ru" aria-label="Русская версия">RU</a></nav>
     <a class="header-link" href="../#download">Download</a>
   </header>
-  <main>
+  <main class="shizuku-guide">
     <section class="seo-page-hero">
       <div class="seo-page-copy">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../android-call-recording/">Call recording on Android</a><span>/</span><span>Shizuku setup</span></nav>
@@ -57,9 +58,19 @@
             <p style="margin:0 0 10px;font-weight:800;color:var(--ink)">Before you start</p>
             <ul style="margin:0;padding-left:20px;color:var(--text);line-height:1.6">
               <li><strong>Current ProZvonki build.</strong> Shizuku call recording is available in the current Google Play and RuStore builds.</li>
-              <li><strong>Shizuku is not our app.</strong> Shizuku is developed by a third-party team, <a href="https://github.com/RikkaApps/Shizuku" target="_blank" rel="noopener">RikkaApps</a>. We are not the authors of Shizuku and <strong>are not responsible for how it works</strong>. Download Shizuku only from the official releases page and use it at your own risk.</li>
+              <li><strong>The original Shizuku</strong> is developed by <a href="https://github.com/RikkaApps/Shizuku" target="_blank" rel="noopener">RikkaApps</a>. ProZvonki is not responsible for its operation. Download the original from the <a href="https://github.com/RikkaApps/Shizuku/releases" target="_blank" rel="noopener">official releases page</a>. <a href="#shizuku-plus">Shizuku+</a> is an optional third-party build.</li>
               <li><strong>Android 11 or newer is required.</strong> On older versions, recording via Shizuku is not available.</li>
+              <li>Some Android versions and system builds need <a href="#firmware">additional settings</a>. If setup or recording fails, find your symptom below.</li>
             </ul>
+            <nav class="guide-shortcuts" aria-labelledby="troubleshooting">
+              <h2 id="troubleshooting">Troubleshooting</h2>
+              <ul>
+                <li><strong>ProZvonki is missing from Shizuku.</strong> Try <a href="#shizuku-plus">Shizuku+ Drop-In</a> as a replacement for the original app.</li>
+                <li><strong>Pairing fails.</strong> Open <a href="#split-screen">Shizuku and Wireless debugging side by side in split screen</a>.</li>
+                <li><strong>The recording is silent.</strong> Wi-Fi Calling can affect audio even when Shizuku is set up correctly. <a href="#silent-recording">Check whether Wi-Fi Calling is turned off</a>.</li>
+              </ul>
+              <p>See also <a href="#adb-pairing">SSL/TLS or ADB pairing errors</a> and <a href="#authorized-apps">checking permission in ProZvonki</a>.</p>
+            </nav>
           </div>
 
           <section class="video-guide" aria-labelledby="shizuku-video-title">
@@ -78,22 +89,87 @@
 
           <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></span>Step 1. Install ProZvonki</h2><p>Install the current ProZvonki build from <strong>Google Play or RuStore</strong>. Shizuku call recording is available in both versions. <a href="../#download">Store links</a> are on the home page.</p></article>
 
-          <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span>Step 2. Install the Shizuku app</h2><p>Download and install <strong>Shizuku</strong> — a separate app that grants other apps elevated privileges without root. Get it from the official releases page: <a href="https://github.com/RikkaApps/Shizuku/releases" target="_blank" rel="noopener">github.com/RikkaApps/Shizuku/releases</a> (package <code>moe.shizuku.privileged.api</code>). Shizuku is also on some app stores — only install it from a trusted source.</p></article>
+          <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span>Step 2. Install the Shizuku app</h2>
+            <p>Start with the original <strong>Shizuku</strong> from RikkaApps. This separate app gives other apps access to Android features that normally require elevated privileges, without rooting your phone. Download and install the APK from the <a href="https://github.com/RikkaApps/Shizuku/releases" target="_blank" rel="noopener">official Shizuku releases page</a>.</p>
+            <details class="guide-details">
+              <summary>Alternative — Shizuku+</summary>
+              <div class="guide-detail-body" id="shizuku-plus">
+                <p>If the original Shizuku fails to start, does not list authorized apps or has compatibility issues with your Android version, you can try Shizuku+. It is a third-party modification with additional fixes and compatibility improvements.</p>
+                <p><strong>Shizuku+ is an unofficial build. ProZvonki did not develop it, has not assessed its security and cannot guarantee compatibility with every device.</strong></p>
+                <ol>
+                  <li>Stop the service in the original Shizuku app.</li>
+                  <li>Uninstall the original Shizuku.</li>
+                  <li>Open the Shizuku+ releases page using the button below.</li>
+                  <li>Expand <strong>Assets</strong> and find the APK with <strong>Drop-In</strong> in its name. This build replaces the original Shizuku and uses the same package name, <code>moe.shizuku.privileged.api</code>.</li>
+                  <li>Download and install that APK.</li>
+                  <li>Set up and start the service as described in step 3.</li>
+                  <li>Grant ProZvonki permission again as described in step 5.</li>
+                </ol>
+                <p><a class="header-link" href="https://github.com/thejaustin/ShizukuPlus/releases" target="_blank" rel="noopener">Download Shizuku+ (GitHub)</a></p>
+              </div>
+            </details>
+          </article>
 
           <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/><circle cx="12" cy="12" r="9"/></svg></span>Step 3. Start the Shizuku service</h2><p>Installing Shizuku alone does not turn it on — you need to start its service. This is the official process from the Shizuku developer. Choose the method that fits you.</p>
 
           <p style="margin:16px 0 4px;font-weight:800;color:var(--ink)">Method A — wireless debugging (Android&nbsp;11+, no computer) — recommended</p>
-          <ol style="margin:0;padding-left:20px;line-height:1.65">
-            <li>Enable <strong>Developer options</strong>: <em>Settings → “About phone”</em> and tap <strong>“Build number”</strong> 7&nbsp;times until “You are now a developer” appears. On some firmwares the build number is under “Software information” or “Version”.</li>
-            <li>Open <strong>“Developer options”</strong>, turn on <strong>“USB debugging”</strong>, then find and turn on <strong>“Wireless debugging”</strong>.</li>
-            <li>In the <strong>Shizuku</strong> app tap start <strong>via wireless debugging</strong> — Shizuku will ask you to pair.</li>
-            <li>In the phone settings open <strong>“Wireless debugging → Pair device with pairing code”</strong> and enter the <strong>pairing code</strong> that Shizuku shows in its notification (done once).</li>
-            <li>Return to Shizuku and finish the start. If it fails, toggle wireless debugging off and on again. If Shizuku shows <em>“Searching for pairing service”</em>, allow the app to <strong>run in the background</strong>.</li>
+          <p>Connect to Wi-Fi. If Developer options is hidden, open Settings → About phone and tap “Build number” seven times. You may find it under “Software information” or “Version”.</p>
+          <ol>
+            <li>In Shizuku, tap <strong>“Pairing”</strong>.</li>
+            <li>Open Developer options on your phone and turn on “USB debugging”.</li>
+            <li>Open <strong>“Wireless debugging”</strong> and turn it on.</li>
+            <li>Tap “Pair device with pairing code”.</li>
+            <li>Android displays a six-digit code. Keep the code dialog open.</li>
+            <li>Enter the code <strong>in the Shizuku notification</strong> or in the app’s pairing field if your version has one.</li>
+            <li>Once pairing succeeds, return to Shizuku and tap <strong>“Start”</strong>.</li>
           </ol>
+          <p><a href="https://shizuku.rikka.app/guide/setup/" target="_blank" rel="noopener">Official Shizuku setup guide</a></p>
+
+          <section class="guide-callout" id="split-screen">
+            <h3>If pairing fails, use split screen</h3>
+            <p>When you switch apps, Shizuku may lose the pairing service. If the notification never appears or you cannot enter the code, keep Shizuku in one half of the screen and Wireless debugging settings in the other.</p>
+            <details class="guide-details">
+              <summary>How to split the screen and enter the code</summary>
+              <div class="guide-detail-body">
+                <ol>
+                  <li>Open Shizuku or Shizuku+.</li>
+                  <li>Open the recent apps view.</li>
+                  <li>Tap the Shizuku icon above its app preview.</li>
+                  <li>Select “Open in split screen view” or the equivalent option on your phone.</li>
+                  <li>Open the phone’s Settings app in the other half of the screen.</li>
+                  <li>In Developer options, open “Wireless debugging”.</li>
+                  <li>In the Shizuku half, tap “Pairing”.</li>
+                  <li>In Settings, tap “Pair device with pairing code”.</li>
+                  <li>Enter the six-digit code in the Shizuku notification or in the app’s pairing field if available.</li>
+                  <li>Once pairing succeeds, tap “Start” in Shizuku.</li>
+                </ol>
+                <p><a href="https://github.com/thejaustin/ShizukuPlus/issues/654" target="_blank" rel="noopener">Report of a missing pairing notification</a></p>
+              </div>
+            </details>
+            <p><strong>Keep Wireless debugging settings open until pairing finishes. Split screen is only needed if regular pairing fails. You can leave split screen once the service starts.</strong></p>
+          </section>
+
+          <details class="guide-details">
+            <summary>SSL/TLS error or ADB pairing error</summary>
+            <div class="guide-detail-body" id="adb-pairing">
+              <p>If Shizuku or Shizuku+ reports an SSL/TLS error or cannot complete ADB pairing, try clearing old debugging authorizations. A factory reset is unnecessary. Previously authorized computers may prompt you to approve debugging again.</p>
+              <ol>
+                <li>Open Developer options.</li>
+                <li>Tap “Revoke USB debugging authorizations”.</li>
+                <li>Open “Wireless debugging”.</li>
+                <li>Under paired devices, select and forget old Shizuku entries.</li>
+                <li>Turn off wireless debugging.</li>
+                <li>Restart your phone.</li>
+                <li>If a VPN is connected, disconnect it temporarily.</li>
+                <li>Turn wireless debugging back on.</li>
+                <li>Pair again with a new code. Use <a href="#split-screen">split screen</a> if needed.</li>
+                <li>Start the Shizuku service. Reconnect your VPN if you disconnected it.</li>
+              </ol>
+            </div>
+          </details>
 
           <p style="margin:16px 0 4px;font-weight:800;color:var(--ink)">Method B — via a computer (ADB)</p>
-          <p style="margin:0">Suitable for Android&nbsp;10 and older, or when wireless debugging is unavailable. Download <strong>SDK Platform Tools</strong> from Google, enable “USB debugging” on the phone, connect it to the PC over USB and approve the debugging prompt. Then run this command in a terminal:</p>
-          <p style="margin:8px 0"><code>adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh</code></p>
+          <p>If wireless debugging is unavailable, you can start the service from a computer. Shizuku itself can run on older Android releases, but call recording in ProZvonki requires <strong>Android 11 or later</strong>. Install Google’s SDK Platform Tools, enable USB debugging, connect the phone to your computer via USB and approve the debugging prompt. In Shizuku, open the option to start from a computer and run the command shown by your installed version in a terminal.</p>
 
           <p style="margin:16px 0 4px;font-weight:800;color:var(--ink)">Method C — root</p>
           <p style="margin:0">If the phone is rooted, the Shizuku service starts with a single tap right from the app.</p>
@@ -102,21 +178,59 @@
 
           <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg></span>Step 4. Open the recording settings in ProZvonki</h2><p>In ProZvonki go to <strong>Settings → the “Data” section → “Call recording”</strong>. There you'll see the <strong>ShizukiVoiceRecorder</strong> block with the Shizuku status. Possible statuses: “Shizuku is not running or not installed”, “No Shizuku permission”, “Shizuku ready”.</p></article>
 
-          <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>Step 5. Grant the Shizuku permission</h2><p>If the status is “No Shizuku permission”, tap the <strong>“Grant Shizuku permission”</strong> button and confirm the request in the Shizuku pop-up. The status should change to <strong>“Shizuku ready”</strong>.</p></article>
+          <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>Step 5. Grant the Shizuku permission</h2><p>If the status is “No Shizuku permission”, tap the <strong>“Grant Shizuku permission”</strong> button and confirm the request in the Shizuku pop-up. The status should change to <strong>“Shizuku ready”</strong>.</p>
+            <details class="guide-details">
+              <summary>Shizuku shows 0 authorized apps</summary>
+              <div class="guide-detail-body" id="authorized-apps">
+                <p>If the service is running but ProZvonki is missing from the list, first check permission in ProZvonki itself. An empty list can be a display issue.</p>
+                <ol>
+                  <li>In ProZvonki, open Settings → Data → Call recording and tap <strong>“Refresh status”</strong>. If it says “Shizuku ready”, continue to the test call.</li>
+                  <li>If permission is still unavailable, stop and restart the Shizuku service.</li>
+                  <li>If that does not help, restart your phone and start the service again.</li>
+                  <li>Check for Shizuku updates. In ProZvonki tap “Grant Shizuku permission” again and confirm the request.</li>
+                  <li>If the problem persists, you can switch to <a href="#shizuku-plus">Shizuku+ Drop-In</a>.</li>
+                </ol>
+              </div>
+            </details>
+          </article>
 
-          <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="22" height="12" rx="6"/><circle cx="16" cy="12" r="3"/></svg></span>Step 6. Turn on auto-recording</h2><p>When the status is “Shizuku ready”, turn on the <strong>“Auto-record all calls”</strong> toggle. From this point, incoming and outgoing conversations are recorded automatically. Recordings are linked to the matching calls in the journal and stored on the device <strong>in encrypted form</strong>. The diagnostics of the last recording are shown under the toggle.</p></article>
+          <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="22" height="12" rx="6"/><circle cx="16" cy="12" r="3"/></svg></span>Step 6. Turn on auto-recording</h2><p>When the status is “Shizuku ready”, turn on the <strong>“Auto-record all calls”</strong> toggle. From this point, incoming and outgoing conversations are recorded automatically. Recordings are linked to the matching calls in the journal and stored on the device <strong>in encrypted form</strong>. The diagnostics of the last recording are shown under the toggle.</p>
+            <p>Make a test phone call in accordance with applicable call-recording laws. Play the recording from the call log and check that you can hear both people. If there is no audio, see <a href="#silent-recording">The call recording is silent</a>.</p>
+          </article>
+
+          <section class="guide-callout" id="silent-recording" aria-labelledby="silent-recording-title">
+            <h2 id="silent-recording-title">The call recording is silent</h2>
+            <h3>Check Wi-Fi Calling (VoWiFi)</h3>
+            <p>On some phones, Android may restrict access to call audio when a carrier routes calls over Wi-Fi. Even when Shizuku is running and ProZvonki has permission, the saved file may contain silence or only one person’s voice.</p>
+            <p><strong>For this test, turn off only Wi-Fi Calling. Leave Wi-Fi and wireless debugging on.</strong></p>
+            <ol>
+              <li>Open the phone’s Settings app.</li>
+              <li>Open “Connections” if your phone has this section.</li>
+              <li>Find <strong>“Wi-Fi Calling”</strong>.</li>
+              <li>Turn it off for the SIM used for the call. If you use two SIMs, check each one.</li>
+              <li>Make a new test call.</li>
+              <li>Play the new recording in the ProZvonki call log and listen for both voices.</li>
+            </ol>
+            <p>If you cannot find the option in Connections, check the Phone app settings, SIM settings or mobile network settings. If your carrier offers a network preference, you can try “Mobile network preferred”. This may not resolve the audio issue.</p>
+            <p>Turning off Wi-Fi Calling can make it harder to place or receive calls in areas with weak mobile reception.</p>
+            <p>On the phone used for testing, both voices were audible in new ProZvonki recordings after Wi-Fi Calling was turned off. <a href="https://github.com/kitsumed/ShizuCallRecorder/issues/13" target="_blank" rel="noopener">Similar reports from ShizuCallRecorder users</a>.</p>
+          </section>
 
           <div style="border:1px solid var(--line);background:var(--mint);border-radius:16px;padding:20px 22px;margin:28px 0">
-            <p style="margin:0 0 8px;font-weight:800;color:var(--ink)">Next: text and conversation summary</p>
-            <p style="margin:0;color:var(--text);line-height:1.6">Recordings can be <strong>transcribed into text</strong> and turned into a <strong>short conversation summary</strong> — all offline, right on the phone. How to enable it, pick the language, and what affects quality is in a separate guide: <a href="../call-transcription/"><strong>Call transcription and conversation summary</strong></a>.</p>
+            <p style="margin:0 0 8px;font-weight:800;color:var(--ink)">What you can do with a recording</p>
+            <p>Once call recording is set up, you can enable transcription and get a short summary of each recorded call. Both features work offline on your phone.</p>
+            <p style="margin-top:10px"><a href="../call-transcription/"><strong>How to set up call transcripts and summaries</strong></a></p>
           </div>
 
-          <article><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>Notes for specific firmwares</h2><p>Per the Shizuku developer's recommendations, some skins need extra settings:</p>
-          <ul style="margin:6px 0 0;padding-left:20px;line-height:1.65">
-            <li><strong>MIUI / HyperOS (Xiaomi, Redmi, POCO)</strong> — in Developer options change the “USB debugging notification style” to <strong>“Android”</strong> and enable the separate <strong>“USB debugging (Security settings)”</strong> option.</li>
-            <li><strong>ColorOS / Realme UI (OPPO, Realme, OnePlus)</strong> — disable <strong>“Permission monitoring”</strong> and enable <strong>“USB debugging (Security settings)”</strong>.</li>
-            <li><strong>Flyme (Meizu)</strong> — disable <strong>“Flyme payment protection”</strong>.</li>
-            <li><strong>If Shizuku stops randomly</strong> — allow the app to run in the background (remove battery restrictions) and turn off the USB data transfer mode in Developer options.</li>
+          <article id="firmware"><h2><span class="item-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>Notes for specific firmwares</h2>
+          <p>The names and locations of these settings vary by Android version. Check the options available on your phone.</p>
+          <ul>
+            <li>If Shizuku stops running, check background activity restrictions and battery saver. Allow Shizuku to run in the background. When connected via USB, check that USB file transfer mode is off.</li>
+            <li>If permission is missing, <a href="#authorized-apps">refresh the status in ProZvonki</a>. If the original Shizuku still shows an empty list, try <a href="#shizuku-plus">Shizuku+ Drop-In</a>.</li>
+            <li>If Shizuku loses the pairing service, open <a href="#split-screen">Shizuku and Wireless debugging in split screen</a>.</li>
+            <li>If Developer options includes “USB debugging notification style”, set it to “Android”. If it has a separate “USB debugging (Security settings)” switch, enable it.</li>
+            <li>For <a href="#adb-pairing">ADB errors</a>, check whether “Auto Blocker” or “Maximum restrictions” is active. On some phones, “Permission monitoring” or “Payment protection” can also restrict debugging. Turn a protection off only temporarily to diagnose the issue. Restore it afterwards if the required feature still works with it enabled.</li>
+            <li>If the recording is silent, <a href="#silent-recording">check Wi-Fi Calling</a>.</li>
           </ul>
           <p style="margin-top:10px">If the status in ProZvonki doesn't change to “Shizuku ready”, restart the Shizuku service and tap “Refresh status”.</p></article>
 
@@ -141,14 +255,59 @@
         <p class="eyebrow">FAQ</p>
         <h2>Frequently asked questions about recording via Shizuku</h2>
       </div>
-      <div class="faq-list">
-        <details><summary>Which ProZvonki builds support call recording?</summary><p>Shizuku call recording is available in the current ProZvonki builds from Google Play and RuStore.</p></details>
-        <details><summary>Is Shizuku your app?</summary><p>No. Shizuku is a separate third-party app by the RikkaApps team. We are not its developers and are not responsible for how it works. Download Shizuku only from the official GitHub releases page and use it at your own risk.</p></details>
-        <details><summary>Do I need root to record?</summary><p>No. On Android 11 and newer, the Shizuku service can be started via wireless debugging right on the phone — with no computer and no root. Root is only an optional alternative that makes starting easier.</p></details>
-        <details><summary>Do I need to do anything after a reboot?</summary><p>Yes. Without root, the Shizuku service stops when the phone is turned off or rebooted. After it turns on, start Shizuku again — otherwise recording won't work.</p></details>
-        <details><summary>Which Android version is required?</summary><p>Android 11 and newer. On older versions, recording via Shizuku is not available — the app shows the status “Unavailable: Android 11+ required”.</p></details>
-        <details><summary>Where are the recordings stored?</summary><p>Recordings are stored on the device itself in encrypted form and are automatically linked to the matching calls in the journal. By default they are not sent off the phone. Upload happens only after you explicitly enable recording attachment to Bitrix24 or delivery through the outgoing WebHook.</p></details>
-        <details><summary>Who is responsible for complying with call-recording laws?</summary><p>Recording phone calls is regulated by the laws of your country. Using the feature and warning the other party about recording is your responsibility.</p></details>
+      <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Which ProZvonki builds support call recording?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Shizuku call recording is available in the current ProZvonki builds from Google Play and RuStore.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Is Shizuku your app?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">No. RikkaApps develops the original Shizuku. Download it from the <a href="https://github.com/RikkaApps/Shizuku/releases" target="_blank" rel="noopener">official releases page</a> and use it at your own risk. <a href="#shizuku-plus">Shizuku+</a> is an optional, unofficial alternative from a different developer.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Do I need root to record?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">No. On Android 11 and newer, the Shizuku service can be started via wireless debugging right on the phone — with no computer and no root. Root is only an optional alternative that makes starting easier.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Do I need to do anything after a reboot?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Yes. Without root, the Shizuku service stops when the phone is turned off or rebooted. After it turns on, start Shizuku again — otherwise recording won't work.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Which Android version is required?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Android 11 and newer. On older versions, recording via Shizuku is not available — the app shows the status “Unavailable: Android 11+ required”.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Where are the recordings stored?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Recordings are stored on the device itself in encrypted form and are automatically linked to the matching calls in the journal. By default they are not sent off the phone. Upload happens only after you explicitly enable recording attachment to Bitrix24 or delivery through the outgoing WebHook.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Who is responsible for complying with call-recording laws?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Recording phone calls is regulated by the laws of your country. Using the feature and warning the other party about recording is your responsibility.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Shizuku is running but does not list ProZvonki. What should I do?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Check <a href="#authorized-apps">permission status in ProZvonki</a>, restart the service and check for Shizuku updates. If the issue persists, you can try Shizuku+ Drop-In.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">What is Shizuku+?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">It is an optional, unofficial modification of Shizuku with additional fixes and compatibility improvements. Use the <a href="#shizuku-plus">Drop-In build</a> to replace the original app.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">What if I cannot enter the pairing code?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Open Shizuku and Wireless debugging settings <a href="#split-screen">side by side in split screen</a>. You can then see the Android code while entering it in Shizuku.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">What should I do if Shizuku reports an SSL/TLS error?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Revoke debugging authorizations, forget old Shizuku pairings and <a href="#adb-pairing">pair again over ADB</a> with a new code.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Why is the call recording silent?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Wi-Fi Calling is one possible cause. Try <a href="#silent-recording">turning off Wi-Fi Calling</a>, make a new call and listen to the recording.</p></div>
+        </details>
+        <details itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <summary itemprop="name">Do I need to turn off Wi-Fi to record calls?</summary>
+          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">No. Wi-Fi and Wi-Fi Calling are separate settings. If the audio is missing, try turning off only <a href="#silent-recording">Wi-Fi Calling</a>. You can leave Wi-Fi and wireless debugging on.</p></div>
+        </details>
       </div>
     </section>
   </main>
