@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="1010" viewBox="31 140 1190 1010" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">TTT — TrueTalkTranslate</title>
+  <desc id="logo-desc">Three letter T shapes, two people, two speech bubbles with translation symbols, and two opposed curved arrows.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="0.16" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#005ab4"/>
+      <stop offset="0.47" stop-color="#0254a6"/>
+      <stop offset="1" stop-color="#034687"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0ed14e"/>
+      <stop offset="0.5" stop-color="#0acc4d"/>
+      <stop offset="1" stop-color="#03b743"/>
+    </linearGradient>
+    <linearGradient id="left-t" x1="55" y1="1040" x2="482" y2="795" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#033c7e"/>
+      <stop offset="0.55" stop-color="#04488e"/>
+      <stop offset="1" stop-color="#0354a1"/>
+    </linearGradient>
+    <linearGradient id="right-t" x1="770" y1="800" x2="1198" y2="1070" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0dce4f"/>
+      <stop offset="0.46" stop-color="#0bc94b"/>
+      <stop offset="1" stop-color="#03b743"/>
+    </linearGradient>
+    <linearGradient id="bridge" x1="55" y1="0" x2="1198" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#043e85"/>
+      <stop offset="0.12" stop-color="#0067b3"/>
+      <stop offset="0.30" stop-color="#00bcea"/>
+      <stop offset="0.43" stop-color="#00e3fa"/>
+      <stop offset="0.57" stop-color="#00e3fa"/>
+      <stop offset="0.65" stop-color="#04ede2"/>
+      <stop offset="0.82" stop-color="#20ef7b"/>
+      <stop offset="0.94" stop-color="#0bd451"/>
+      <stop offset="1" stop-color="#04b743"/>
+    </linearGradient>
+    <linearGradient id="center-t" x1="0" y1="735" x2="0" y2="1106" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00e3fa"/>
+      <stop offset="0.045" stop-color="#00e3fa"/>
+      <stop offset="1" stop-color="#00aafa"/>
+    </linearGradient>
+    <linearGradient id="arrow-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#008bf9"/>
+      <stop offset="1" stop-color="#0080f0"/>
+    </linearGradient>
+    <linearGradient id="arrow-green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20d12d"/>
+      <stop offset="1" stop-color="#2cda35"/>
+    </linearGradient>
+    <!-- Both translation arrows share identical geometry. -->
+    <path id="arrow-shape" d="M 528,253 C 579,215 638,203 704,224 L 712,201 C 716,191 725,191 731,199 L 782,266 C 788,274 783,280 775,283 L 694,311 C 685,314 677,307 681,297 L 691,267 C 644,251 591,256 550,284 C 539,292 526,287 522,278 C 517,270 520,260 528,253 Z"/>
+    <clipPath id="ttt-silhouette" clipPathUnits="userSpaceOnUse">
+      <path d="M 54,825 C 54,811 85,804 124,796 C 210,782 316,776 442,776 C 467,776 485,794 485,819 V 838 C 485,863 466,879 442,879 H 353 L 355,1061 C 355,1086 335,1106 310,1106 H 245 C 220,1106 200,1086 200,1061 L 203,879 H 96 C 71,879 54,861 54,836 Z M 809,776 C 936,776 1042,782 1128,796 C 1167,804 1198,811 1198,825 V 838 C 1198,863 1179,879 1155,879 H 1051 L 1053,1061 C 1053,1086 1033,1106 1008,1106 H 941 C 916,1106 896,1086 896,1061 V 879 H 809 C 784,879 767,861 767,836 V 819 C 767,794 785,776 809,776 Z M 550,735 H 701 L 705,1060 C 705,1087 685,1106 659,1106 H 594 C 567,1106 547,1087 547,1060 Z M 54,825 C 54,809 61,799 77,787 C 214,695 423,648 626,648 C 829,648 1037,695 1175,787 C 1191,798 1198,809 1198,825 C 1042,772 857,749 701,750 L 550,749 C 395,749 211,772 54,825 Z" clip-rule="nonzero"/>
+    </clipPath>
+    <linearGradient id="side-join-feather" x1="0" y1="0" x2="1254" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.17942583732057416" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.2711323763955343" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.7288676236044657" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.8205741626794258" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="soft-join-filter" filterUnits="userSpaceOnUse" x="-100" y="-100" width="1454" height="1454" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <mask id="bridge-soft-blend" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254" mask-type="alpha">
+      <path fill="url(#side-join-feather)" filter="url(#soft-join-filter)" d="M -100,-100 H 1354 V 907 L 1198,852 C 1042,799 857,776 701,777 L 550,776 C 395,776 211,799 54,852 L -100,907 Z"/>
+      <path fill="#ffffff" d="M -100,-100 H 1354 V 880 L 1198,825 C 1042,772 857,749 701,750 L 550,749 C 395,749 211,772 54,825 L -100,880 Z"/>
+    </mask>
+  </defs>
+  <g id="people">
+    <g id="left-person" fill="url(#blue)">
+      <ellipse cx="215.5" cy="527" rx="88.5" ry="88"/>
+      <path d="M 56,784 C 50,692 122,624 215,624 C 263,624 305,641 337,668 C 224,691 126,731 56,784 Z"/>
+    </g>
+    <g id="right-person" fill="url(#green)">
+      <ellipse cx="1040" cy="532.5" rx="87" ry="86"/>
+      <path d="M 918,670 C 950,642 992,625 1040,625 C 1130,625 1200,691 1196,784 C 1125,732 1029,694 918,670 Z"/>
+    </g>
+  </g>
+  <g id="translation-bubbles">
+    <path id="bubble-chinese" fill="url(#blue)" d="M 434,274 C 511,274 574,326 574,391 C 574,456 512,509 434,509 C 424,509 414,508 404,507 L 334,547 L 348,486 C 315,464 294,429 294,391 C 294,326 357,274 434,274 Z"/>
+    <path id="character-wen" fill="#ffffff" fill-rule="evenodd" d="M 370,336 H 428 V 315 H 449 V 336 H 507 V 355 H 486 C 480,375 470,393 453,408 C 471,421 491,430 509,436 L 499,456 C 475,447 454,436 438,422 C 420,436 400,447 378,456 L 368,436 C 389,428 408,419 423,408 C 408,393 397,375 392,355 H 370 Z M 413,355 C 418,370 427,384 438,396 C 450,384 459,370 464,355 Z"/>
+    <path id="bubble-latin" fill="url(#green)" d="M 834,296 C 907,296 966,346 966,407 C 966,441 946,473 915,493 L 924,554 L 858,516 C 850,517 842,518 834,518 C 761,518 702,468 702,407 C 702,346 761,296 834,296 Z"/>
+    <path id="character-a" fill="#ffffff" fill-rule="evenodd" d="M 825,337 H 852 L 908,467 H 880 L 866,434 H 810 L 796,467 H 767 Z M 838,364 L 819,411 H 857 Z"/>
+  </g>
+  <g id="translation-arrows">
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" href="#arrow-shape" xlink:href="#arrow-shape" fill="url(#arrow-blue)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" href="#arrow-shape" xlink:href="#arrow-shape" fill="url(#arrow-green)" transform="rotate(180 638 394)"/>
+  </g>
+  <g id="three-t-letters" clip-path="url(#ttt-silhouette)">
+    <!--A single silhouette with localized color feathering at the two side joins.-->
+    <rect id="silhouette-base" x="0" y="620" width="1254" height="510" fill="url(#bridge)"/>
+    <path id="letter-left" fill="url(#left-t)" d="M 54,825 C 54,811 85,804 124,796 C 210,782 316,776 442,776 C 467,776 485,794 485,819 V 838 C 485,863 466,879 442,879 H 353 L 355,1061 C 355,1086 335,1106 310,1106 H 245 C 220,1106 200,1086 200,1061 L 203,879 H 96 C 71,879 54,861 54,836 Z"/>
+    <path id="letter-right" fill="url(#right-t)" d="M 809,776 C 936,776 1042,782 1128,796 C 1167,804 1198,811 1198,825 V 838 C 1198,863 1179,879 1155,879 H 1051 L 1053,1061 C 1053,1086 1033,1106 1008,1106 H 941 C 916,1106 896,1086 896,1061 V 879 H 809 C 784,879 767,861 767,836 V 819 C 767,794 785,776 809,776 Z"/>
+    <path id="central-stem" fill="url(#center-t)" d="M 550,735 H 701 L 705,1060 C 705,1087 685,1106 659,1106 H 594 C 567,1106 547,1087 547,1060 Z"/>
+    <rect id="connecting-arch-blend" x="0" y="620" width="1254" height="510" fill="url(#bridge)" mask="url(#bridge-soft-blend)"/>
+  </g>
+</svg>

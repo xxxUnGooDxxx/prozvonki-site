@@ -326,3 +326,20 @@ html:not([data-theme="dark"]) body:not(:has(.skin-stage .pp-full[src*="/assets/s
 /* Expose the common background on broad sections, but keep cards, callouts,
    cookie notice, navigation and download panel as readable surfaces. */
 html body:not(:has(.skin-stage .pp-full[src*="/assets/skins/skin_"])) :is(.seo-page-hero,.seo-links-section,.section:not(.download-section):not(.page-cta),.site-footer,.faq-page,.pp-home,.story-page){background:transparent!important}
+
+/* Companion projects: one concise showcase, using the existing theme tokens. */
+.story-projects{padding:clamp(34px,5vw,58px) 0;border-top:1px solid var(--story-border);margin-top:42px}
+.story-projects h2{color:var(--story-ink);font-size:clamp(34px,4.2vw,56px);font-weight:655;line-height:1.08;letter-spacing:-.05em;margin:0 0 25px}
+.project-feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,76px)}
+.project-copy{min-width:0}
+.project-brand{display:flex;align-items:center;gap:17px;margin-bottom:18px}
+.project-mark{box-sizing:border-box;display:grid;place-items:center;flex:0 0 88px;width:88px;height:88px;padding:8px;background:#fff;border:1px solid var(--story-border);border-radius:20px}
+.project-mark img{display:block;width:100%;height:auto;max-height:100%;object-fit:contain}
+.project-brand h3{margin:0 0 7px;font-size:clamp(26px,3vw,42px);line-height:1.1;letter-spacing:-.045em;font-weight:680;overflow-wrap:anywhere;color:var(--story-ink)}
+.project-tagline{font-size:clamp(17px,2vw,22px);font-weight:600;color:var(--story-accent)}
+.project-copy>p{font-size:clamp(17px,1.6vw,20px);line-height:1.6;max-width:570px;color:var(--story-text);margin:0 0 18px}
+.project-copy>p.project-perks{font-size:15px;color:var(--story-muted);margin-bottom:20px}
+.project-visual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:490px;width:100%;justify-self:end}
+.project-visual img{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;border:1px solid var(--story-border);box-shadow:0 14px 32px #0002}
+@media(max-width:760px){.story-projects{margin-top:30px;padding:32px 0 42px}.story-projects h2{margin-bottom:20px}.project-feature{grid-template-columns:1fr;gap:22px}.project-brand{gap:12px;margin-bottom:14px}.project-mark{flex-basis:68px;width:68px;height:68px;border-radius:15px}.project-visual{justify-self:center;gap:10px}.project-visual img{border-radius:12px}.project-copy .story-action{gap:8px}.project-copy .story-button{min-height:47px;font-size:14px;padding:10px 15px}}
+@media(min-width:1101px) and (max-width:1220px){.site-header .top-nav{gap:10px;font-size:14px}.site-header{padding-left:20px;padding-right:20px;gap:10px}}

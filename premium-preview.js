@@ -68,3 +68,13 @@
     dialog.addEventListener('close',()=>{document.body.classList.remove('skin-lightbox-open');start=null;if(opener){opener.focus({preventScroll:true});opener=null}});
   }
 }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
+
+/* The shared navigation includes the project section on the matching home page. */
+;(()=>{function init(){
+  const ru=document.documentElement.lang.toLowerCase().startsWith('ru'),base=ru?'/':'/en/',url=base+'#projects';
+  for(const menu of document.querySelectorAll('.site-header .top-nav,.site-header .pp-menu')){
+    if([...menu.querySelectorAll('a')].some(a=>a.getAttribute('href')===url))continue;
+    const reviews=[...menu.querySelectorAll('a')].find(a=>a.getAttribute('href')===base+'#reviews');
+    if(!reviews)continue;const link=document.createElement('a');link.href=url;link.textContent=ru?'Проекты':'Projects';reviews.insertAdjacentElement('afterend',link);
+  }
+}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
