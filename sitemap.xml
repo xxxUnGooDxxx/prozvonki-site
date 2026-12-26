@@ -1,502 +1,501 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pro-zvonki.ru/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/faq/</loc>
     <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/faq/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/faq/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/faq/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/faq/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/faq/</loc>
     <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/faq/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/faq/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/faq/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/faq/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/zvonilka-android/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-android/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-dialer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-android/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-android/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-dialer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-android/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/android-dialer/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-android/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-dialer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-android/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-android/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-dialer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-android/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/opredelitel-nomera/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/opredelitel-nomera/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/opredelitel-nomera/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/opredelitel-nomera/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/opredelitel-nomera/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/zashchita-blizkih/</loc>
     <lastmod>2026-08-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zashchita-blizkih/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zashchita-blizkih/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zashchita-blizkih/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zashchita-blizkih/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/protect-loved-ones/</loc>
     <lastmod>2026-08-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zashchita-blizkih/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/en/protect-loved-ones/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zashchita-blizkih/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/en/protect-loved-ones/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-zashchity-blizkih/</loc>
     <lastmod>2026-08-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-zashchity-blizkih/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-zashchity-blizkih/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/protect-loved-ones-setup/</loc>
     <lastmod>2026-08-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-zashchity-blizkih/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-zashchity-blizkih/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/en/protect-loved-ones-setup/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/blokirovka-spam-zvonkov/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/block-spam-calls/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/block-spam-calls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/block-spam-calls/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/block-spam-calls/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/block-spam-calls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/blokirovka-spam-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/zhurnal-zvonkov/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zhurnal-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-log/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zhurnal-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zhurnal-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-log/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zhurnal-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/call-log/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zhurnal-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-log/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zhurnal-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zhurnal-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-log/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zhurnal-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/crm-dlya-zvonkov/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/crm-dlya-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-crm/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/crm-dlya-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/crm-dlya-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/crm-dlya-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/call-crm/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/crm-dlya-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-crm/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/crm-dlya-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/crm-dlya-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/crm-dlya-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/uchet-zvonkov-klientov/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/client-call-tracking/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/client-call-tracking/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/client-call-tracking/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/client-call-tracking/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/client-call-tracking/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/uchet-zvonkov-klientov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/zadachi-posle-zvonka/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zadachi-posle-zvonka/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/post-call-tasks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zadachi-posle-zvonka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zadachi-posle-zvonka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/post-call-tasks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zadachi-posle-zvonka/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/post-call-tasks/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zadachi-posle-zvonka/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/post-call-tasks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zadachi-posle-zvonka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zadachi-posle-zvonka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/post-call-tasks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zadachi-posle-zvonka/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/otchety-po-zvonkam/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/otchety-po-zvonkam/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-reports/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/otchety-po-zvonkam/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/otchety-po-zvonkam/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-reports/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/otchety-po-zvonkam/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/call-reports/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/otchety-po-zvonkam/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-reports/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/otchety-po-zvonkam/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/otchety-po-zvonkam/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-reports/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/otchety-po-zvonkam/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/golosovoy-nabor/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/golosovoy-nabor/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/voice-dialing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/golosovoy-nabor/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/golosovoy-nabor/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/voice-dialing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/golosovoy-nabor/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/voice-dialing/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/golosovoy-nabor/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/voice-dialing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/golosovoy-nabor/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/golosovoy-nabor/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/voice-dialing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/golosovoy-nabor/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/obo-mne/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/obo-mne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/about-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/obo-mne/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/obo-mne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/about-you/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/obo-mne/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/about-you/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/obo-mne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/about-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/obo-mne/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/obo-mne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/about-you/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/obo-mne/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/incoming-call-screen/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/incoming-call-screen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/incoming-call-screen/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/incoming-call-screen/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/incoming-call-screen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/ekran-vhodyashchego-zvonka/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/dual-sim-dialer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/dual-sim-dialer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/dual-sim-dialer/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/dual-sim-dialer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/dual-sim-dialer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zvonilka-dlya-dvuh-sim/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/sms-vizitka/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/sms-vizitka/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-business-card/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/sms-vizitka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/sms-vizitka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-business-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/sms-vizitka/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/sms-business-card/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/sms-vizitka/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-business-card/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/sms-vizitka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/sms-vizitka/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-business-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/sms-vizitka/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/temy-oformleniya/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/temy-oformleniya/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/themes/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/temy-oformleniya/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/temy-oformleniya/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/themes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/temy-oformleniya/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/themes/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/temy-oformleniya/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/themes/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/temy-oformleniya/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/temy-oformleniya/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/themes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/temy-oformleniya/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/peresylka-sms-na-pochtu/</loc>
     <lastmod>2026-06-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-to-email/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-to-email/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/sms-to-email/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-to-email/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/sms-to-email/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/peresylka-sms-na-pochtu/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/integraciya-megafon-vats/</loc>
     <lastmod>2026-09-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-megafon-vats/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-megafon-vats/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-megafon-vats/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-megafon-vats/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-megafon-vats/</loc>
     <lastmod>2026-09-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-megafon-vats/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-megafon-vats/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-megafon-vats/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-megafon-vats/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/integraciya-beeline-oats/</loc>
     <lastmod>2026-09-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-beeline-oats/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-beeline-oats/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-beeline-oats/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-beeline-oats/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-beeline-oats/</loc>
     <lastmod>2026-09-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-beeline-oats/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-beeline-oats/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-beeline-oats/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-beeline-oats/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/integraciya-webhook/</loc>
     <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-webhook/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-integration/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-webhook/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-webhook/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-integration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-webhook/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/webhook-integration/</loc>
     <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-webhook/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-integration/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-webhook/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-webhook/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-integration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-webhook/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-webhook/</loc>
     <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-webhook/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-webhook/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-webhook/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-webhook/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/webhook-setup/</loc>
     <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-webhook/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-webhook/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-webhook/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/webhook-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-webhook/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/integraciya-bitrix24/</loc>
     <lastmod>2026-09-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-bitrix24/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-integration/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-bitrix24/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-bitrix24/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-integration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-bitrix24/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/bitrix24-integration/</loc>
     <lastmod>2026-07-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-bitrix24/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-integration/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-bitrix24/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-bitrix24/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-integration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-bitrix24/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-bitrix24/</loc>
     <lastmod>2026-09-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-bitrix24/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-bitrix24/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-bitrix24/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-bitrix24/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/bitrix24-setup/</loc>
     <lastmod>2026-07-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-bitrix24/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-bitrix24/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-bitrix24/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/bitrix24-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-bitrix24/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/integraciya-amocrm/</loc>
     <lastmod>2026-09-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-amocrm/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-integration/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-amocrm/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-amocrm/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-integration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-amocrm/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/amocrm-integration/</loc>
     <lastmod>2026-07-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-amocrm/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-integration/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-amocrm/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/integraciya-amocrm/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-integration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/integraciya-amocrm/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-amocrm/</loc>
     <lastmod>2026-09-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-amocrm/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-amocrm/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-amocrm/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-amocrm/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/amocrm-setup/</loc>
     <lastmod>2026-07-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-amocrm/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-amocrm/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-amocrm/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/amocrm-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-amocrm/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/rasshifrovka-zvonkov/</loc>
     <lastmod>2026-11-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-transcription/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-transcription/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/call-transcription/</loc>
     <lastmod>2026-11-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-transcription/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-transcription/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/rasshifrovka-zvonkov/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/zapis-razgovorov-shizuku/</loc>
     <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-recording-shizuku/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-recording-shizuku/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/zapis-zvonkov-android/</loc>
     <lastmod>2026-09-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-zvonkov-android/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-call-recording/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-zvonkov-android/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-zvonkov-android/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-call-recording/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-zvonkov-android/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/android-call-recording/</loc>
     <lastmod>2026-07-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-zvonkov-android/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-call-recording/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-zvonkov-android/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-zvonkov-android/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/android-call-recording/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-zvonkov-android/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/call-recording-shizuku/</loc>
     <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-recording-shizuku/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/call-recording-shizuku/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/zapis-razgovorov-shizuku/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/privacy/</loc>
     <lastmod>2026-09-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/privacy-en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/privacy-en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/privacy/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/privacy-en/</loc>
     <lastmod>2026-09-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/privacy-en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/privacy-en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/privacy/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/data-deletion/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/data-deletion/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/data-deletion-en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/data-deletion/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/data-deletion/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/data-deletion-en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/data-deletion/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/data-deletion-en/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/data-deletion/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/data-deletion-en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/data-deletion/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/data-deletion/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/data-deletion-en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/data-deletion/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-telefona/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/phone-setup/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-telefona/xiaomi/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/xiaomi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/xiaomi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/phone-setup/xiaomi/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/xiaomi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/xiaomi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/xiaomi/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-telefona/samsung/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/samsung/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/samsung/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/phone-setup/samsung/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/samsung/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/samsung/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/samsung/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-telefona/bbk/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/bbk/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/bbk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/phone-setup/bbk/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/bbk/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/bbk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/bbk/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-telefona/huawei/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/huawei/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/huawei/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/phone-setup/huawei/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/huawei/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/huawei/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/huawei/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/nastrojka-telefona/transsion/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/transsion/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/transsion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/" />
   </url>
   <url>
     <loc>https://pro-zvonki.ru/en/phone-setup/transsion/</loc>
     <lastmod>2026-07-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/transsion/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pro-zvonki.ru/en/phone-setup/transsion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pro-zvonki.ru/nastrojka-telefona/transsion/" />
   </url>
-</urlset>
+<url><loc>https://pro-zvonki.ru/skiny/</loc></url><url><loc>https://pro-zvonki.ru/skiny/default/</loc></url><url><loc>https://pro-zvonki.ru/skiny/fire-storm/</loc></url><url><loc>https://pro-zvonki.ru/skiny/frozen/</loc></url><url><loc>https://pro-zvonki.ru/skiny/magic-storm/</loc></url><url><loc>https://pro-zvonki.ru/skiny/ocean-pearl/</loc></url><url><loc>https://pro-zvonki.ru/skiny/sky-kingdom/</loc></url><url><loc>https://pro-zvonki.ru/nastrojka-oformleniya/</loc></url><url><loc>https://pro-zvonki.ru/sip-phone/</loc></url><url><loc>https://pro-zvonki.ru/vozmozhnosti/</loc></url><url><loc>https://pro-zvonki.ru/en/skins/</loc></url><url><loc>https://pro-zvonki.ru/en/skins/default/</loc></url><url><loc>https://pro-zvonki.ru/en/skins/fire-storm/</loc></url><url><loc>https://pro-zvonki.ru/en/skins/frozen/</loc></url><url><loc>https://pro-zvonki.ru/en/skins/magic-storm/</loc></url><url><loc>https://pro-zvonki.ru/en/skins/ocean-pearl/</loc></url><url><loc>https://pro-zvonki.ru/en/skins/sky-kingdom/</loc></url><url><loc>https://pro-zvonki.ru/en/customize/</loc></url><url><loc>https://pro-zvonki.ru/en/sip-phone/</loc></url><url><loc>https://pro-zvonki.ru/en/features/</loc></url><url><loc>https://pro-zvonki.ru/business/</loc></url><url><loc>https://pro-zvonki.ru/en/business/</loc></url></urlset>

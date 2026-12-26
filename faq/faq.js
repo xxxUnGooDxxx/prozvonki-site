@@ -52,12 +52,18 @@
     toc.scrollTo({ left: target, behavior: 'smooth' });
   }
 
+  function jumpTo(id) {
+    var el=document.getElementById(id); if(!el || !nav)return;
+    var top=parseFloat(getComputedStyle(nav).top)||0;
+    window.scrollTo({top:window.scrollY+el.getBoundingClientRect().top-top-nav.offsetHeight-8,behavior:'instant'});
+    requestAnimationFrame(spy);
+  }
   function spy() {
     if (!links.length) return;
     // Не подсвечиваем во время активного поиска (часть секций скрыта).
     if (input && input.value.trim() !== '') return;
 
-    var line = (nav ? nav.getBoundingClientRect().bottom : 0) + 12;
+    var line = (nav ? Math.max(nav.getBoundingClientRect().bottom,(parseFloat(getComputedStyle(nav).top)||0)+nav.offsetHeight) : 0) + 12;
     var current = ids[0];
     for (var i = 0; i < ids.length; i++) {
       var el = document.getElementById(ids[i]);
@@ -65,9 +71,9 @@
     }
 
     if (current !== lastActive) {
-      links.forEach(function (a) { a.classList.remove('active'); });
+      links.forEach(function (a) { a.classList.remove('active'); a.removeAttribute('aria-current'); });
       if (byId[current]) {
-        byId[current].classList.add('active');
+        byId[current].classList.add('active'); byId[current].setAttribute('aria-current','location'); document.querySelectorAll('[data-faq-language]').forEach(function(a){a.href=a.dataset.faqLanguage+'#'+current;});
         centerChip(byId[current]);
       }
       lastActive = current;
@@ -84,13 +90,17 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
   spy();
+  function restoreTopic(){var id=location.hash.slice(1);if(byId[id])jumpTo(id);}
+  if(location.hash){window.addEventListener('load',function(){setTimeout(restoreTopic,100);},{once:true});if(document.fonts)document.fonts.ready.then(function(){setTimeout(restoreTopic,100);});}
 
   // Клик по чипу очищает поиск, чтобы переход к разделу сработал.
+  window.addEventListener('hashchange',function(){if(byId[location.hash.slice(1)])jumpTo(location.hash.slice(1));});
   if (toc) {
     toc.addEventListener('click', function (e) {
       var a = e.target.closest('a');
       if (!a) return;
       if (input && input.value) { input.value = ''; applySearch(); }
+      var id=a.getAttribute('href').slice(1); if(byId[id]){e.preventDefault();history.pushState(null,'','#'+id);jumpTo(id);}
     });
   }
 })();

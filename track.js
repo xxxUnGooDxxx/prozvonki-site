@@ -52,8 +52,8 @@
   function wire() {
     var attr = getAttribution();
     [
-      ['.store-badge-google',  TRACKERS.google_play, 'google_play', 'click_google_play'],
-      ['.store-badge-rustore', TRACKERS.rustore,     'rustore',     'click_rustore']
+      ['.store-badge-google,a[data-store="google"]',  TRACKERS.google_play, 'google_play', 'click_google_play'],
+      ['.store-badge-rustore,a[data-store="rustore"]', TRACKERS.rustore,     'rustore',     'click_rustore']
     ].forEach(function (m) {
       document.querySelectorAll('a' + m[0]).forEach(function (a) {
         a.href = buildUrl(m[1], m[2], attr);

@@ -2,10 +2,10 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1"><script>(function(){try{var k='pz-theme',t=localStorage.getItem(k);if(t!=='light'&&t!=='dark'){var h=new Date().getHours();t=(h>=19||h<7)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Страница не найдена — ProZvonki</title>
   <meta name="description" content="Запрошенная страница не найдена. Вернитесь на главную страницу ProZvonki.">
-  <meta name="robots" content="noindex, follow">
+  
   <style>
     :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; --green:#15985d; --green-dark:#086b42; --ink:#142019; --text:#42544a; --line:#d9e9df; }
     * { box-sizing: border-box; }
@@ -16,7 +16,7 @@
     .brand-mark { position:relative; width:38px; height:38px; flex:0 0 38px; border-radius:9px; background:linear-gradient(145deg,#20b970,#0b7546); box-shadow:0 8px 22px rgba(21,152,93,.2); }
     .brand-mark::before { content:""; position:absolute; inset:8px 11px; border:3px solid #fff; border-top-width:5px; border-radius:4px; transform:rotate(-22deg); }
     .brand-mark::after { content:""; position:absolute; width:5px; height:5px; left:8px; bottom:7px; border-radius:50%; background:#fff; box-shadow:17px -17px 0 #fff; }
-    .header-link,.primary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 19px; border-radius:8px; background:var(--green); color:#fff; font-weight:800; box-shadow:0 12px 28px rgba(21,152,93,.18); }
+    .header-link,.primary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 19px; border-radius:8px; background:var(--green); color:var(--on-solid-green,#fff); font-weight:800; box-shadow:0 12px 28px rgba(21,152,93,.18); }
     .header-link:hover,.primary:hover { background:var(--green-dark); }
     main { min-height:calc(100vh - 69px); display:grid; place-items:center; padding:clamp(48px,8vw,100px) clamp(20px,5vw,72px); background:radial-gradient(circle at 75% 35%,rgba(21,152,93,.14),transparent 31%),linear-gradient(180deg,#fff 0%,#f5fbf7 100%); }
     .error-card { width:min(100%,760px); text-align:center; }
@@ -30,12 +30,9 @@
     .secondary:hover { border-color:var(--green); }
     @media (max-width:520px) { .site-header { padding:12px 18px; } .header-link { min-height:40px; padding:0 14px; font-size:14px; } .actions { flex-direction:column; } .actions a { width:100%; } }
   </style>
-</head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("pz-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script><meta name="robots" content="noindex, follow"><link rel="stylesheet" href="/premium-preview.css"><script defer src="/premium-preview.js"></script><link rel="stylesheet" href="/story-v2.css"><script defer src="/theme.js"></script></head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="ProZvonki — на главную"><span class="brand-mark" aria-hidden="true"></span><span>ProZvonki</span></a>
-    <a class="header-link" href="/">На главную</a>
-  </header>
+  <header class="site-header"><a class="brand" href="/"><span class="brand-mark"><img src="/ProZvonki%20200%20na%20200.png" alt=""></span><span>ProZvonki</span></a><nav class="top-nav" aria-label="Navigation"><a href="/#visual">Оформление</a><a href="/vozmozhnosti/">Возможности</a><a href="/business/">Для бизнеса</a><a href="/#reviews">Отзывы</a><a href="/faq/">Помощь</a><a href="/en/">EN</a></nav><details class="pp-mobile"><summary>Меню</summary><div class="pp-menu"><a href="/#visual">Оформление</a><a href="/vozmozhnosti/">Возможности</a><a href="/business/">Для бизнеса</a><a href="/#reviews">Отзывы</a><a href="/faq/">Помощь</a><a href="/en/">EN</a><a href="/#download">Скачать</a></div></details><div class="story-header-actions"><button class="pp-theme" id="pp-theme-toggle" type="button">☀</button><a class="header-link" href="/#download">Скачать</a></div></header>
   <main>
     <section class="error-card" aria-labelledby="error-title">
       <p class="error-code" aria-hidden="true">404</p>
