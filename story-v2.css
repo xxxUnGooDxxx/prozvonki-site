@@ -108,8 +108,8 @@ html[data-theme="dark"]{--on-solid-green:#241b04}
 .site-header .brand{gap:7px;line-height:1}
 .site-header .brand-mark{
   flex:0 0 auto;
-  width:1.02em;height:1.02em;
-  width:1.344cap;height:1.344cap;
+  width:1.122em;height:1.122em;
+  width:1.4784cap;height:1.4784cap;
   border-radius:.2em;box-shadow:none;
 }
 .site-header .brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
