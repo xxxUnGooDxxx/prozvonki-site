@@ -69,12 +69,12 @@
   }
 }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
 
-/* The shared navigation includes the project section on the matching home page. */
+/* Shared navigation points to the standalone companion project directory. */
 ;(()=>{function init(){
-  const ru=document.documentElement.lang.toLowerCase().startsWith('ru'),base=ru?'/':'/en/',url=base+'#projects';
+  const ru=document.documentElement.lang.toLowerCase().startsWith('ru'),base=ru?'/':'/en/',url=base+'projects/';
   for(const menu of document.querySelectorAll('.site-header .top-nav,.site-header .pp-menu')){
     if([...menu.querySelectorAll('a')].some(a=>a.getAttribute('href')===url))continue;
     const reviews=[...menu.querySelectorAll('a')].find(a=>a.getAttribute('href')===base+'#reviews');
-    if(!reviews)continue;const link=document.createElement('a');link.href=url;link.textContent=ru?'Проекты':'Projects';reviews.insertAdjacentElement('afterend',link);
+    if(!reviews)continue;const link=document.createElement('a');link.href=url;link.textContent=ru?'Наши проекты':'Our projects';reviews.insertAdjacentElement('afterend',link);
   }
 }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
