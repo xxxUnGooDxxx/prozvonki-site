@@ -214,19 +214,30 @@ html[data-theme="dark"]{--on-solid-green:#241b04}
 @media(max-width:760px){.skin-pricing .skin-price-or::before{height:25px}}
 
 
-/* Immersive Fire Storm detail: the header keeps the selected site theme. */
-html body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]){
-  background:#16100d linear-gradient(180deg,rgba(13,9,7,.35),rgba(13,9,7,.46));
-  background-image:linear-gradient(180deg,rgba(13,9,7,.30),rgba(13,9,7,.48)),url("/assets/skins/fire-storm-backdrop.webp");
+
+/* Immersive skin detail pages. The navigation keeps the selected site theme. */
+html body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]){
+  background-color:var(--skin-base,#16100d);
+  background-image:linear-gradient(180deg,var(--skin-shade-top,rgba(13,9,7,.30)),var(--skin-shade-bottom,rgba(13,9,7,.48))),var(--skin-backdrop,none);
   background-position:center,center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed;
 }
-body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]) .pp-home{
-  --story-paper:#211712;--story-stage:transparent;--story-ink:#fff8f1;--story-text:#eee4dc;--story-muted:#d8cbc1;--story-border:#ffffff30;--story-accent:#ffc801;
+body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]){--skin-backdrop:url("/assets/skins/fire-storm-backdrop.webp");--skin-base:#16100d;--skin-panel:#211712}
+body:has(.skin-stage .pp-full[src*="skin_default_preview_"]){--skin-backdrop:url("/assets/skins/default-backdrop.webp");--skin-base:#161616;--skin-panel:#20201d;--skin-shade-top:rgba(9,9,9,.16);--skin-shade-bottom:rgba(9,9,9,.38)}
+body:has(.skin-stage .pp-full[src*="skin_frozen_preview_"]){--skin-backdrop:url("/assets/skins/frozen-backdrop.webp");--skin-base:#07182c;--skin-panel:#0f2239;--skin-shade-top:rgba(5,12,24,.34);--skin-shade-bottom:rgba(5,12,24,.65)}
+body:has(.skin-stage .pp-full[src*="skin_magic_storm_preview_"]){--skin-backdrop:url("/assets/skins/magic-storm-backdrop.webp");--skin-base:#140b23;--skin-panel:#211632;--skin-shade-top:rgba(11,5,21,.29);--skin-shade-bottom:rgba(11,5,21,.55)}
+body:has(.skin-stage .pp-full[src*="skin_ocean_pearl_preview_"]){--skin-backdrop:url("/assets/skins/ocean-pearl-backdrop.webp");--skin-base:#061c2b;--skin-panel:#102b3b;--skin-shade-top:rgba(3,14,24,.35);--skin-shade-bottom:rgba(3,14,24,.67)}
+body:has(.skin-stage .pp-full[src*="skin_sky_kingdom_preview_"]){--skin-backdrop:url("/assets/skins/sky-kingdom-backdrop.webp");--skin-base:#071d3c;--skin-panel:#142a45;--skin-shade-top:rgba(5,13,30,.37);--skin-shade-bottom:rgba(5,13,30,.72)}
+body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .pp-home{
+  --story-paper:var(--skin-panel,#211712);--story-stage:transparent;--story-ink:#fff8f1;--story-text:#eee4dc;--story-muted:#d8cbc1;--story-border:#ffffff30;--story-accent:#ffc801;
   --ink:#fff8f1;--text:#eee4dc;--muted:#d8cbc1;--pp-soft:#eee4dc;--pp-border:#ffffff30;--green-dark:#ffc801;--green:#ffc801;
   color:var(--story-ink);background:transparent;
 }
-.skin-stage:has(.pp-full[src*="skin_fire_storm_preview_"]){--skin-ambient-enabled:0;background:transparent;border-color:transparent}
-.skin-stage:has(.pp-full[src*="skin_fire_storm_preview_"]) .pp-full{box-shadow:0 12px 45px #0005}
-body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]) .skin-strip .pp-thumbs button{background:#21171255}
-body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]) .pp-footer{background:transparent;color:var(--story-text)}
-body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]) .pp-footer a{color:var(--story-text)}
+.skin-stage:has(.pp-full[src*="/assets/skins/skin_"]){--skin-ambient-enabled:0;position:relative;isolation:isolate;overflow:hidden;background:transparent;border-color:transparent}
+.skin-stage:has(.pp-full[src*="/assets/skins/skin_"]) .pp-full{position:relative;z-index:2;box-shadow:0 12px 45px #0005}
+.skin-stage:has(.pp-full[src*="/assets/skins/skin_"]) .pp-count{position:relative;z-index:2;color:#fff;background:#14151bdd;border-radius:999px;padding:4px 8px;gap:12px}
+.skin-stage:has(.pp-full[src*="/assets/skins/skin_"]) .pp-count button{background:var(--skin-panel,#28201d);color:#fff;border-color:#fff4}
+.skin-stage:has(.pp-full[src*="/assets/skins/skin_"]) .pp-count button:hover{background:#ffc801;color:#241b04}
+body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .skin-strip .pp-thumbs button{background:#11151b55}
+body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .pp-footer{background:transparent;color:var(--story-text)}
+body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .pp-footer a{color:var(--story-text)}
+body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) :is(.skin-detail-page h1,.skin-detail-page h2,.skin-head p,.skin-strip p,.skin-related a,.skin-back,.pp-footer){text-shadow:0 1px 5px #0008}
