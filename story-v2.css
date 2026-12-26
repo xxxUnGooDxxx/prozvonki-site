@@ -193,3 +193,16 @@ html[data-theme="dark"]{--on-solid-green:#241b04}
 .skin-stage:has(.pp-full[src*="skin_fire_storm_preview_"]) .pp-count button{background:#28201d;color:#fff;border-color:#fff4}
 .skin-stage:has(.pp-full[src*="skin_fire_storm_preview_"]) .pp-count button:hover{background:#ffc801;color:#241b04}
 @media(prefers-reduced-motion:reduce){.skin-stage .skin-ambient img{transition:none}}
+
+/* Equal-sized action pills in the skin detail header. */
+.skin-head{--skin-pill-width:200px;--skin-pill-height:53px}
+.skin-head .skin-price-amount,.skin-head .skin-points-trigger,.skin-head .pp-actions .pp-btn{
+  box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+  width:var(--skin-pill-width);max-width:100%;height:var(--skin-pill-height);
+  min-height:var(--skin-pill-height);padding:8px 12px;border-radius:100px;
+  font-size:16px;line-height:1.15;text-align:center;font-weight:690;
+}
+@media(max-width:760px){
+  .skin-head{--skin-pill-width:clamp(116px,39vw,200px);--skin-pill-height:47px}
+  .skin-head .skin-price-amount,.skin-head .skin-points-trigger,.skin-head .pp-actions .pp-btn{font-size:14px;padding:4px 8px}
+}
