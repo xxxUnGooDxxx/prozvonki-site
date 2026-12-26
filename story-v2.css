@@ -280,3 +280,6 @@ body:has(.skin-stage .pp-full[src*="skin_sky_kingdom_preview_"]){--skin-price-co
 .skin-detail-page .skin-pricing .skin-price-amount,.skin-detail-page .skin-pricing .skin-points-trigger,.skin-detail-page .skin-head .pp-actions .pp-btn{
   background:var(--skin-price-color,var(--story-brand));color:#17131a!important;border-color:transparent;
 }
+
+/* On phones, the persistent header is the download entry point; skip the redundant skin detail CTA. */
+@media(max-width:760px){.skin-detail-page .skin-head>.pp-actions{display:none}}
