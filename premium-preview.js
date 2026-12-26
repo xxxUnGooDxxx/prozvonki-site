@@ -20,3 +20,15 @@
     new MutationObserver(sync).observe(display,{attributes:true,attributeFilter:['src']});
   }
 }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
+
+/* Shared gallery navigation for existing detail pages; homepage has static links. */
+;(()=>{function init(){
+  const ru=document.documentElement.lang.toLowerCase().startsWith('ru'),url=ru?'/skiny/':'/en/skins/';
+  for(const menu of document.querySelectorAll('.site-header .top-nav,.site-header .pp-menu')){
+    if([...menu.querySelectorAll('a')].some(a=>a.getAttribute('href')===url))continue;
+    const customization=[...menu.querySelectorAll('a')].find(a=>a.getAttribute('href')===(ru?'/#visual':'/en/#visual'));
+    if(!customization)continue;
+    const link=document.createElement('a');link.href=url;link.textContent='Skins';
+    customization.insertAdjacentElement('afterend',link);
+  }
+}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();

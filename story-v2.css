@@ -241,3 +241,7 @@ body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .skin-strip .pp-thumb
 body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .pp-footer{background:transparent;color:var(--story-text)}
 body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .pp-footer a{color:var(--story-text)}
 body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) :is(.skin-detail-page h1,.skin-detail-page h2,.skin-head p,.skin-strip p,.skin-related a,.skin-back,.pp-footer){text-shadow:0 1px 5px #0008}
+
+/* Allow the additional Skins link without crowding the navigation. */
+@media(min-width:1101px) and (max-width:1280px){.site-header{gap:13px;padding-left:clamp(20px,2.4vw,36px);padding-right:clamp(20px,2.4vw,36px)}.site-header .top-nav{gap:clamp(10px,1.3vw,16px);font-size:14px}}
+.site-header .pp-mobile[open] .pp-menu{max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain}
