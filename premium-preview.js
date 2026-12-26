@@ -54,7 +54,7 @@
     expand.innerHTML='<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 3l6 6m12-6-6 6M3 21l6-6m12 6-6-6"/></svg>';
     expand.title=label.open;stage.append(expand);
     display.tabIndex=0;display.setAttribute('role','button');display.setAttribute('aria-label',label.open+': '+display.alt);
-    function show(i,syncMain){index=(i+thumbs.length)%thumbs.length;pic.src=thumbs[index].dataset.preview;pic.alt=(thumbs[index].querySelector('img')?.alt||display.alt);count.textContent=(index+1)+' / '+thumbs.length;if(syncMain)thumbs[index].click()}
+    function show(i,syncMain){index=(i+thumbs.length)%thumbs.length;pic.src=thumbs[index].dataset.preview;pic.alt=(thumbs[index].querySelector('.skin-thumb-sprite')?.dataset.alt||thumbs[index].querySelector('img')?.alt||display.alt);count.textContent=(index+1)+' / '+thumbs.length;if(syncMain)thumbs[index].click()}
     function open(event){if(dialog.open)return;opener=event.currentTarget;let active=thumbs.findIndex(b=>b.getAttribute('aria-pressed')==='true');if(active<0)active=thumbs.findIndex(b=>b.dataset.preview===display.getAttribute('src'));show(Math.max(0,active),false);dialog.showModal();document.body.classList.add('skin-lightbox-open');close.focus()}
     display.addEventListener('click',open);expand.addEventListener('click',open);
     display.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(e)}});
