@@ -271,12 +271,12 @@ body.skin-lightbox-open{overflow:hidden}
   .skin-lightbox button{width:44px;height:44px}
 }
 
-/* Skin-colored payment alternatives; keep the primary download action brand yellow. */
+/* Match all three skin-detail action pills to the skin palette, leaving the global header unchanged. */
 body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]){--skin-price-color:#ffad52}
 body:has(.skin-stage .pp-full[src*="skin_frozen_preview_"]){--skin-price-color:#76dcff}
 body:has(.skin-stage .pp-full[src*="skin_magic_storm_preview_"]){--skin-price-color:#c5a1ff}
 body:has(.skin-stage .pp-full[src*="skin_ocean_pearl_preview_"]){--skin-price-color:#b9ede8}
 body:has(.skin-stage .pp-full[src*="skin_sky_kingdom_preview_"]){--skin-price-color:#c2d9ff}
-.skin-detail-page .skin-pricing .skin-price-amount,.skin-detail-page .skin-pricing .skin-points-trigger{
-  background:var(--skin-price-color,var(--story-brand));color:#17131a;border-color:transparent;
+.skin-detail-page .skin-pricing .skin-price-amount,.skin-detail-page .skin-pricing .skin-points-trigger,.skin-detail-page .skin-head .pp-actions .pp-btn{
+  background:var(--skin-price-color,var(--story-brand));color:#17131a!important;border-color:transparent;
 }
