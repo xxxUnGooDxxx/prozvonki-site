@@ -206,3 +206,7 @@ html[data-theme="dark"]{--on-solid-green:#241b04}
   .skin-head{--skin-pill-width:clamp(116px,39vw,200px);--skin-pill-height:47px}
   .skin-head .skin-price-amount,.skin-head .skin-points-trigger,.skin-head .pp-actions .pp-btn{font-size:14px;padding:4px 8px}
 }
+
+/* Compact visual separator; retain localized alternative wording for accessibility. */
+.skin-pricing .skin-price-or{font-size:0}
+.skin-pricing .skin-price-or::before{content:"/";font-size:17px;font-weight:550}
