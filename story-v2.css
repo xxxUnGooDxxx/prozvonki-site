@@ -1,5 +1,5 @@
 
-@font-face{font-family:Onest;src:url('/assets/fonts/Onest-Variable.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:Onest;src:url('/assets/fonts/Onest-Variable.woff2') format('woff2'),url('/assets/fonts/Onest-Variable.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
 :root{--story-paper:#f9f9f7;--story-stage:#eef0f2;--story-text:#303a45;--story-muted:#596371;--story-border:#dfe3e6;--story-brand:#ffc801;--story-accent:#765400;--story-ink:#19202a}
 html[data-theme="dark"]{--story-paper:#11131b;--story-stage:#181c27;--story-text:#cdd2dc;--story-muted:#a5adbf;--story-border:#303646;--story-brand:#ffc801;--story-accent:#ffc801;--story-ink:#f3f5f2}
 body,html[data-theme="dark"] body{font-family:Onest,"Segoe UI Variable","Segoe UI",sans-serif;font-weight:400;background:var(--story-paper);color:var(--story-ink)}
@@ -305,3 +305,19 @@ body:has(.skin-stage .pp-full[src*="skin_sky_kingdom_preview_"]){--skin-price-co
 .skin-thumb-pos-7{--thumb-x:50%;--thumb-y:var(--thumb-y2)}
 .skin-thumb-pos-8{--thumb-x:100%;--thumb-y:var(--thumb-y2)}
 .skin-thumb-pos-9{--thumb-x:0%;--thumb-y:var(--thumb-y3)}
+
+/* Unified restrained ProZvonki backdrop for regular pages.
+   Dedicated skin detail pages retain their own artwork and controls. */
+html[data-theme="dark"] body:not(:has(.skin-stage .pp-full[src*="/assets/skins/skin_"])){
+  background-color:#15151a;
+  background-image:linear-gradient(180deg,rgba(13,14,18,.12),rgba(13,14,18,.24)),url("/assets/skins/default-backdrop.webp");
+  background-position:center,center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed;
+}
+html:not([data-theme="dark"]) body:not(:has(.skin-stage .pp-full[src*="/assets/skins/skin_"])){
+  background-color:#f7f5f1;
+  background-image:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.36)),url("/assets/site-light-backdrop.webp");
+  background-position:center,center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed;
+}
+/* Expose the common background on broad sections, but keep cards, callouts,
+   cookie notice, navigation and download panel as readable surfaces. */
+html body:not(:has(.skin-stage .pp-full[src*="/assets/skins/skin_"])) :is(.seo-page-hero,.seo-links-section,.section:not(.download-section):not(.page-cta),.site-footer,.faq-page,.pp-home,.story-page){background:transparent!important}
