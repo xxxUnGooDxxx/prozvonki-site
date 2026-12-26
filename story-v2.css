@@ -283,3 +283,25 @@ body:has(.skin-stage .pp-full[src*="skin_sky_kingdom_preview_"]){--skin-price-co
 
 /* On phones, the persistent header is the download entry point; skip the redundant skin detail CTA. */
 @media(max-width:760px){.skin-detail-page .skin-head>.pp-actions{display:none}}
+
+/* Separate lightweight thumbnail sheets. Full-resolution URLs remain on each thumbnail button. */
+.skin-strip .skin-thumb-sheet button{display:grid;place-items:center;container-type:size}
+.skin-thumb-sheet{--thumb-y1:50%;--thumb-y2:100%;--thumb-y3:100%;--sheet-rows:300%}
+.skin-thumb-sheet-default{--sheet-image:url("/assets/skins/default-thumbs.webp");}
+.skin-thumb-sheet-frozen{--sheet-image:url("/assets/skins/frozen-thumbs.webp");--thumb-y1:33.333333%;--thumb-y2:66.666667%;--sheet-rows:400%}
+.skin-thumb-sheet-fire-storm{--sheet-image:url("/assets/skins/fire-storm-thumbs.webp");}
+.skin-thumb-sheet-magic-storm{--sheet-image:url("/assets/skins/magic-storm-thumbs.webp");--thumb-y1:33.333333%;--thumb-y2:66.666667%;--sheet-rows:400%}
+.skin-thumb-sheet-ocean-pearl{--sheet-image:url("/assets/skins/ocean-pearl-thumbs.webp");--thumb-y1:33.333333%;--thumb-y2:66.666667%;--sheet-rows:400%}
+.skin-thumb-sheet-sky-kingdom{--sheet-image:url("/assets/skins/sky-kingdom-thumbs.webp");--thumb-y1:33.333333%;--thumb-y2:66.666667%;--sheet-rows:400%}
+.skin-thumb-sprite{display:block;width:100%;height:auto;max-height:100%;aspect-ratio:9/16;border-radius:7px;background-image:var(--sheet-image);background-repeat:no-repeat;background-size:300% var(--sheet-rows);background-position:var(--thumb-x,0%) var(--thumb-y,0%);pointer-events:none}
+@supports(width:1cqh){.skin-thumb-sprite{width:min(100%,56.25cqh)}}
+.skin-thumb-pos-0{--thumb-x:0%;--thumb-y:0%}
+.skin-thumb-pos-1{--thumb-x:50%;--thumb-y:0%}
+.skin-thumb-pos-2{--thumb-x:100%;--thumb-y:0%}
+.skin-thumb-pos-3{--thumb-x:0%;--thumb-y:var(--thumb-y1)}
+.skin-thumb-pos-4{--thumb-x:50%;--thumb-y:var(--thumb-y1)}
+.skin-thumb-pos-5{--thumb-x:100%;--thumb-y:var(--thumb-y1)}
+.skin-thumb-pos-6{--thumb-x:0%;--thumb-y:var(--thumb-y2)}
+.skin-thumb-pos-7{--thumb-x:50%;--thumb-y:var(--thumb-y2)}
+.skin-thumb-pos-8{--thumb-x:100%;--thumb-y:var(--thumb-y2)}
+.skin-thumb-pos-9{--thumb-x:0%;--thumb-y:var(--thumb-y3)}
