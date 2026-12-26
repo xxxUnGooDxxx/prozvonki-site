@@ -3,3 +3,20 @@
 ;(()=>{function init(){const menus=[...document.querySelectorAll('details.pp-mobile')];if(!menus.length)return;for(const m of menus){m.addEventListener('click',e=>{if(e.target.closest('.pp-menu a'))m.open=false;});}document.addEventListener('click',e=>{for(const m of menus)if(m.open&&!m.contains(e.target))m.open=false;});document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const m of menus)if(m.open){m.open=false;m.querySelector('summary')?.focus();}});window.addEventListener('hashchange',()=>menus.forEach(m=>m.open=false));window.addEventListener('pageshow',()=>menus.forEach(m=>m.open=false));}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();})();
 
 ;(()=>{function init(){const wraps=[...document.querySelectorAll('.skin-points-wrap')];for(const wrap of wraps){const trigger=wrap.querySelector('.skin-points-trigger');function show(open){wrap.classList.toggle('is-open',open);trigger.setAttribute('aria-expanded',String(open));}trigger.addEventListener('click',()=>show(!wrap.classList.contains('is-open')));document.addEventListener('click',e=>{if(!wrap.contains(e.target))show(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){show(false);if(wrap.contains(document.activeElement))trigger.focus()}});}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();})();
+/* Preview-only ambient effect for Fire Storm; reuse the current original screenshot. */
+;(()=>{function init(){
+  for(const stage of document.querySelectorAll('.skin-stage')){
+    const display=stage.querySelector('.pp-full');
+    if(!display || !/skin_fire_storm_preview_\d+\.webp$/.test(display.getAttribute('src')||'') || getComputedStyle(stage).getPropertyValue('--skin-ambient-enabled').trim()!=='1')continue;
+    const bg=document.createElement('div');bg.className='skin-ambient';bg.setAttribute('aria-hidden','true');
+    const layers=[new Image(),new Image()];layers.forEach(img=>{img.alt='';img.decoding='async';bg.appendChild(img)});stage.prepend(bg);
+    let active=0,revision=0;
+    layers[0].src=display.src;layers[0].classList.add('is-active');
+    async function sync(){const url=display.src,ticket=++revision;if(layers[active].src===url)return;
+      const next=1-active;layers[next].src=url;try{await layers[next].decode()}catch(e){return}
+      if(ticket!==revision || display.src!==url)return;
+      layers[next].classList.add('is-active');layers[active].classList.remove('is-active');active=next;
+    }
+    new MutationObserver(sync).observe(display,{attributes:true,attributeFilter:['src']});
+  }
+}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
