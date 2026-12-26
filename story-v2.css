@@ -108,8 +108,8 @@ html[data-theme="dark"]{--on-solid-green:#241b04}
 .site-header .brand{gap:7px;line-height:1}
 .site-header .brand-mark{
   flex:0 0 auto;
-  width:1.02em;height:1.02em;
-  width:1.344cap;height:1.344cap;
+  width:1.224em;height:1.224em;
+  width:1.6128cap;height:1.6128cap;
   border-radius:.2em;box-shadow:none;
 }
 .site-header .brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
@@ -241,3 +241,42 @@ body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .skin-strip .pp-thumb
 body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .pp-footer{background:transparent;color:var(--story-text)}
 body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) .pp-footer a{color:var(--story-text)}
 body:has(.skin-stage .pp-full[src*="/assets/skins/skin_"]) :is(.skin-detail-page h1,.skin-detail-page h2,.skin-head p,.skin-strip p,.skin-related a,.skin-back,.pp-footer){text-shadow:0 1px 5px #0008}
+
+/* Allow the additional Skins link without crowding the navigation. */
+@media(min-width:1101px) and (max-width:1280px){.site-header{gap:13px;padding-left:clamp(20px,2.4vw,36px);padding-right:clamp(20px,2.4vw,36px)}.site-header .top-nav{gap:clamp(10px,1.3vw,16px);font-size:14px}}
+.site-header .pp-mobile[open] .pp-menu{max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain}
+
+/* Full-window skin preview while keeping the original image ratio. */
+.skin-stage .pp-full[role="button"]{cursor:zoom-in}
+.skin-stage .skin-expand-button{position:absolute;z-index:3;top:14px;right:14px;display:grid;place-items:center;width:44px;height:44px;border:1px solid #ffffff36;border-radius:50%;background:#14151bdd;color:#fff;cursor:zoom-in}
+.skin-expand-button:hover,.skin-expand-button:focus-visible{background:#ffc801;color:#241b04}
+body.skin-lightbox-open{overflow:hidden}
+.skin-lightbox{position:fixed;inset:0;box-sizing:border-box;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:16px 24px 20px;border:0;background:#101014f5;color:#fff;overflow:hidden}
+.skin-lightbox::backdrop{background:#000d}
+.skin-lightbox[open]{display:flex;flex-direction:column;align-items:stretch}
+.skin-lightbox-toolbar{flex:0 0 46px;display:flex;align-items:center;justify-content:center;position:relative}
+.skin-lightbox-count{font:600 16px/1 Onest,"Segoe UI",sans-serif;color:#fff;white-space:nowrap}
+.skin-lightbox button{box-sizing:border-box;display:grid;place-items:center;flex-shrink:0;width:48px;height:48px;padding:0;border-radius:50%;border:1px solid #ffffff40;background:#24242b;color:#fff;font:500 32px/1 Onest,"Segoe UI",sans-serif;cursor:pointer}
+.skin-lightbox button:hover,.skin-lightbox button:focus-visible{background:#ffc801;color:#241b04;border-color:#ffc801}
+.skin-lightbox-close{position:absolute;right:0;top:0}
+.skin-lightbox-canvas{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;justify-items:center;gap:14px;flex:1 1 auto;min-height:0}
+.skin-lightbox-picture{display:block;width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-drag:none;border-radius:9px}
+@media(max-width:600px){
+  .skin-lightbox{padding:10px 12px max(12px,env(safe-area-inset-bottom))}
+  .skin-lightbox-toolbar{flex-basis:44px}
+  .skin-lightbox-canvas{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) 46px;gap:9px}
+  .skin-lightbox-picture{grid-column:1/-1;grid-row:1}
+  .skin-lightbox-prev{grid-column:1;grid-row:2;justify-self:end}
+  .skin-lightbox-next{grid-column:2;grid-row:2;justify-self:start}
+  .skin-lightbox button{width:44px;height:44px}
+}
+
+/* Match all three skin-detail action pills to the skin palette, leaving the global header unchanged. */
+body:has(.skin-stage .pp-full[src*="skin_fire_storm_preview_"]){--skin-price-color:#ffad52}
+body:has(.skin-stage .pp-full[src*="skin_frozen_preview_"]){--skin-price-color:#76dcff}
+body:has(.skin-stage .pp-full[src*="skin_magic_storm_preview_"]){--skin-price-color:#c5a1ff}
+body:has(.skin-stage .pp-full[src*="skin_ocean_pearl_preview_"]){--skin-price-color:#b9ede8}
+body:has(.skin-stage .pp-full[src*="skin_sky_kingdom_preview_"]){--skin-price-color:#c2d9ff}
+.skin-detail-page .skin-pricing .skin-price-amount,.skin-detail-page .skin-pricing .skin-points-trigger,.skin-detail-page .skin-head .pp-actions .pp-btn{
+  background:var(--skin-price-color,var(--story-brand));color:#17131a!important;border-color:transparent;
+}
