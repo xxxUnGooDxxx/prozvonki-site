@@ -1,0 +1,19 @@
+
+/* Scoped real-screen visual updates; only the affected homepage scenes. */
+.stage-frame .screen-composition-v2{width:100%;height:100%;max-height:100%;object-fit:contain;filter:none}
+.chapter-media .screen-composition-v2{display:block;width:100%;height:auto;max-height:330px;object-fit:contain;margin:auto}
+.edge-frame-demo{display:grid;place-items:center;min-height:0;gap:0;width:100%;margin:0;isolation:isolate;}
+.edge-device{position:relative;display:block;width:clamp(160px,24vw,212px);max-width:100%;padding:2.5px;border-radius:19px;background:linear-gradient(145deg,#737983 0%,#20242c 22%,#080a0e 54%,#545a63 80%,#13171d);box-shadow:0 15px 25px #0004,0 0 0 .6px #7b8191;isolation:isolate}
+.edge-display{position:relative;display:block;aspect-ratio:9/20;border-radius:17px;overflow:hidden;background:#10131a;isolation:isolate}
+.edge-display img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;aspect-ratio:9/20;filter:none}
+.edge-display::after{content:"";position:absolute;inset:2px;box-sizing:border-box;border:2px solid #69d8ff;border-radius:16px;background:none;box-shadow:inset 0 0 4px #69d8ff66;pointer-events:none;opacity:.88;animation:edgePulse 3.8s ease-in-out infinite}
+.edge-frame-caption{display:block;text-align:center;color:var(--story-muted);font-size:13px;line-height:1.35;margin:0;}
+@keyframes edgePulse{0%,100%{opacity:.68;filter:hue-rotate(0deg)}50%{opacity:1;filter:hue-rotate(25deg)}}
+@media(max-width:900px){.chapter-media .screen-composition-v2{max-height:290px}.edge-device{width:clamp(156px,45vw,205px)}}
+@media(max-width:420px){.edge-device{width:clamp(156px,47vw,190px)}}
+@media(prefers-reduced-motion:reduce){.edge-display::after{animation:none;opacity:.72}}
+.seo-slideshow-two figure{animation:seoSlideTwo 10s infinite}.seo-slideshow-two figure:nth-child(2){animation-delay:5s}
+@keyframes seoSlideTwo{0%,44%{opacity:1;transform:translateX(0)}50%,94%{opacity:0;transform:translateX(-18px)}95%,100%{opacity:0;transform:translateX(18px)}}
+@media(prefers-reduced-motion:reduce){.seo-slideshow-two figure{animation:none;opacity:0}.seo-slideshow-two figure:first-child{opacity:1}}
+
+@supports (mask-composite: exclude) { .edge-display::after{border-color:transparent;background:conic-gradient(from 25deg,#69d8ff,#aa74ff,#7aecce,#69d8ff) border-box;mask:linear-gradient(#fff 0 0) padding-box,linear-gradient(#fff 0 0);mask-composite:exclude;box-shadow:none} }
